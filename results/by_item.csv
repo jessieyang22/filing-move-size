@@ -1,0 +1,10 @@
+item,name,n,pct_over_2sd,ci_low,ci_high,median_z
+2.02,Earnings release,1243,57.8,55.1,60.6,2.41
+7.01,Reg FD disclosure,497,12.1,9.5,15.2,0.7
+8.01,Other events,819,6.3,4.9,8.2,0.6
+1.01,Material agreement entered,211,6.2,3.6,10.3,0.66
+5.02,Officer or director change,716,5.7,4.2,7.7,0.6
+1.02,Material agreement ended,37,5.4,1.5,17.7,0.58
+2.03,New debt obligation,149,5.4,2.7,10.2,0.7
+5.03,Charter or bylaw amendment,137,5.1,2.5,10.2,0.55
+5.07,Shareholder vote results,290,4.1,2.4,7.1,0.56
